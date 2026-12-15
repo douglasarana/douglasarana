@@ -7,7 +7,7 @@ I automate the boring, risky parts of operations: identity lifecycle, alert tria
 - 🔐 **Identity & Access:** PAM and MFA rollouts (Keeper, Segura, CyberArk), Entra ID, PingOne, OIDC / OAuth2 / SAML, RBAC
 - ⚙️ **Automation:** n8n, Python, Node.js, Google Apps Script, REST APIs, webhooks
 - 📡 **Operations background:** NOC and VoIP/SIP troubleshooting, observability with Grafana, Zabbix, Uptime Kuma
-- 🧠 **Currently building:** secure AI agents — authorization and policy (OPA) for LLM tools, in a self-hosted homelab
+- 🧠 **Currently building:** an AI inbox agent with non-human identity: certificate in Key Vault, least privilege in Exchange, human approval and audit
 
 #### Stack
 `Python` `JavaScript / Node.js` `React` `Express` `n8n` `PostgreSQL` `Docker` `Linux` `Git`
@@ -15,9 +15,8 @@ I automate the boring, risky parts of operations: identity lifecycle, alert tria
 #### Featured work
 | Project | What it does |
 |---|---|
-| [n8n-iam-noc-automation](https://github.com/douglasarana/n8n-iam-noc-automation) | Onboarding/offboarding and NOC alert triage workflows on self-hosted n8n + PostgreSQL |
-| _More coming soon_ | |
+| [nhi-guarded-inbox-agent](https://github.com/douglasarana/nhi-guarded-inbox-agent) | AI agent that turns emails into tasks and reply drafts, with a scoped non-human identity, human approval and audit |
 
 #### Contact
 🌎 Guatemala · Remote · English / Spanish
-[Upwork](https://www.upwork.com/freelancers/~01e87291a79909d342) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+[Upwork](https://www.upwork.com/freelancers/~01e87291a79909d342) · [LinkedIn](https://www.linkedin.com/in/douglas-a-419139bb/)
